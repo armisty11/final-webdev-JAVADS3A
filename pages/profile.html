@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>WatchuThink - Profile</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<h1>WatchuThink</h1>
+			<p>Your thoughts, your space. ♡</p>
+		</header>
+		<nav class="menu">
+			<a href="../index.html">Home</a>
+			<a href="feed.html">Explore Posts</a>
+			<a href="profile.html">Profile</a>
+			<a href="about.html">About Us</a>
+			<a href="login.html" id="navLogin">Login</a>
+			<button type="button" id="logoutButton" class="small-button hidden">Logout</button>
+		</nav>
+		<main class="profile-container">
+			<section class="profile-card">
+				<div class="profile-avatar">♡</div>
+				<h2 id="profileUsername">My Profile</h2>
+				<p class="muted">Your little corner of WatchuThink.</p>
+				<h3>My Bio</h3>
+				<p id="bio">Loading profile...</p>
+				<form id="bioForm">
+					<label for="newBio">Update your bio</label>
+					<textarea id="newBio" maxlength="250" placeholder="Tell the community a little about yourself."></textarea>
+					<button type="submit">Save Bio</button>
+					<p id="profileMessage" class="message"></p>
+				</form>
+			</section>
+			<section class="profile-card">
+				<h2>My Posts</h2>
+				<div id="myPosts"><p>Loading your posts...</p></div>
+			</section>
+		</main>
+		<footer class="page-footer">SAY IT. SHARE IT. BE YOU. ♡</footer>
+		<script src="../src/js/common.js"></script>
+		<script src="../src/js/profile.js"></script>
+	</body>
+</html>

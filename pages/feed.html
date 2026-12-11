@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>WatchuThink - Explore Posts</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<h1>WatchuThink</h1>
+			<p>Your thoughts, your space. ♡</p>
+		</header>
+		<nav class="menu">
+			<a href="../index.html">Home</a>
+			<a href="feed.html">Explore Posts</a>
+			<a href="profile.html">Profile</a>
+			<a href="about.html">About Us</a>
+			<a href="login.html" id="navLogin">Login</a>
+			<button type="button" id="logoutButton" class="small-button hidden">Logout</button>
+		</nav>
+		<main class="feed-container">
+			<aside class="sidebar">
+				<h3>Your Space ♡</h3>
+				<p>Share your thoughts and discover new perspectives.</p>
+				<a href="../index.html">⌂ Home</a>
+				<a href="feed.html">♡ Explore Posts</a>
+				<a href="profile.html">☺ My Profile</a>
+				<a href="about.html">♡ About Us</a>
+				<div class="reminder">
+					<h3>Community Reminder</h3>
+					<p>Be kind. Respect opinions. Keep sharing your thoughts!</p>
+				</div>
+			</aside>
+			<section class="main-feed">
+				<div class="post composer">
+					<h2>What's on your mind?</h2>
+					<p id="loginNotice" class="message">Log in to publish your own post.</p>
+					<form id="postForm">
+						<textarea id="postContent" maxlength="1000" placeholder="Share your thoughts..." required></textarea>
+						<button type="submit">Post ♡</button>
+					</form>
+					<p id="postMessage" class="message"></p>
+				</div>
+				<div class="feed-heading">
+					<h2>Community Thoughts</h2>
+					<button type="button" id="refreshPosts" class="secondary-button">Refresh</button>
+				</div>
+				<div id="posts">
+					<p>Loading posts...</p>
+				</div>
+			</section>
+		</main>
+		<footer class="page-footer">SAY IT. SHARE IT. BE YOU. ♡</footer>
+		<script src="../src/js/common.js"></script>
+		<script src="../src/js/feed.js"></script>
+	</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>WatchuThink - Login</title>
+		<link rel="stylesheet" href="../src/css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<h1>WatchuThink</h1>
+			<p>Your thoughts, your space. ♡</p>
+		</header>
+		<nav class="menu">
+			<a href="../index.html">Home</a>
+			<a href="feed.html">Explore Posts</a>
+			<a href="signup.html">Create Account</a>
+		</nav>
+		<main class="auth-box">
+			<h2>Welcome Back!</h2>
+			<p>Log in to share your thoughts.</p>
+			<form id="loginForm">
+				<label for="username">Username</label>
+				<input id="username" type="text" placeholder="Enter your username" required>
+				<label for="password">Password</label>
+				<input id="password" type="password" placeholder="Enter your password" required>
+				<button type="submit">Login</button>
+				<p id="message" class="message"></p>
+			</form>
+			<p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+			<p><a href="../index.html">Back to Home</a></p>
+		</main>
+		<script src="../src/js/common.js"></script>
+		<script src="../src/js/auth.js"></script>
+	</body>
+</html>
